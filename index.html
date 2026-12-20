@@ -3,54 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#211638">
-  <title>A Birthday Surprise</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="theme-color" content="#fffdfd">
+  <title>Happy Birthday!</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
   <canvas id="fireworks" aria-hidden="true"></canvas>
 
-  <main class="scene">
-    <p class="eyebrow">A little something for you</p>
+  <main class="stage">
+    <div
+      class="card"
+      id="birthdayCard"
+      role="button"
+      tabindex="0"
+      aria-label="Open the birthday card"
+      aria-expanded="false"
+    >
+      <section class="inside-page" aria-label="Birthday greeting">
+        <div class="inside-art" aria-hidden="true"></div>
+        <div class="inside-wash" aria-hidden="true"></div>
 
-    <button class="card" id="birthdayCard" type="button"
-            aria-label="Open the birthday card" aria-expanded="false">
-      <span class="card-shadow" aria-hidden="true"></span>
+        <div class="inside-content">
+          <h1 class="birthday-message">Happy Birthday Ate Lala!<br>I love you!</h1>
+          <button class="boom-button" id="fireworkButton" type="button">
+            more fireworks
+          </button>
+        </div>
+      </section>
 
-      <span class="card-cover">
-        <span class="cover-sparkle sparkle-one">✦</span>
-        <span class="cover-sparkle sparkle-two">✧</span>
-        <span class="cover-topline">A SPECIAL DAY FOR</span>
-        <span class="cover-title">YOU!</span>
-        <span class="cover-subtitle">tap to open</span>
-        <span class="cover-seal" aria-hidden="true">♡</span>
-      </span>
+      <section class="cover-page" aria-hidden="true">
+        <div class="cover-border">
+          <span class="doodle doodle-star star-a">✦</span>
+          <span class="doodle doodle-star star-b">✧</span>
+          <span class="doodle doodle-heart heart-a">♡</span>
 
-      <span class="card-inside">
-        <span class="inside-art" aria-hidden="true"></span>
-        <span class="inside-content">
-          <span class="inside-kicker">TODAY IS ALL ABOUT YOU</span>
-          <span class="inside-title">Happy Birthday!</span>
-          <span class="inside-message">
-            Wishing you a day filled with little joys, big smiles,
-            and memories that make you happy. You deserve all the
-            wonderful things life has to offer.
-          </span>
-          <span class="inside-signoff">Have the best day ✨</span>
-          <span class="inside-actions">
-            <span class="firework-button" id="fireworkButton" role="button" tabindex="0">
-              Launch more fireworks <span aria-hidden="true">🎆</span>
-            </span>
-            <span class="close-hint">Tap the card again to close</span>
-          </span>
-        </span>
-      </span>
-    </button>
+          <svg class="gift-art" viewBox="0 0 260 230" role="img" aria-label="">
+            <g stroke="#242124" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M130 60 C95 17 48 31 64 65 C76 89 111 79 130 60Z" fill="#e8d5ff"/>
+              <path d="M130 60 C162 15 213 30 197 65 C185 88 149 80 130 60Z" fill="#f5c6df"/>
+              <path d="M130 60 L130 189" fill="none"/>
+              <path d="M43 91 L217 91 L207 195 Q130 215 53 195Z" fill="#f1dcff"/>
+              <path d="M43 91 L130 109 L217 91" fill="#fff8fd"/>
+              <path d="M109 95 L151 103 L151 204 L109 199Z" fill="#f5c2df"/>
+              <path d="M44 91 L53 195 Q77 202 109 204 L109 95Z" fill="#e8d5ff"/>
+              <path d="M151 103 L217 91 L207 195 Q183 202 151 204Z" fill="#f6d6eb"/>
+              <path d="M83 125 l10 10 M178 139 l-10 10" fill="none" stroke-width="4"/>
+            </g>
+            <g fill="#f4c95e" stroke="#242124" stroke-width="4" stroke-linejoin="round">
+              <path d="M31 45 l6 13 14 2 -11 9 3 14 -12 -7 -12 7 3 -14 -11 -9 14 -2Z"/>
+              <path d="M222 43 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2Z"/>
+            </g>
+            <path d="M93 177 Q130 165 167 177" fill="none" stroke="#242124" stroke-width="4" stroke-linecap="round"/>
+          </svg>
 
-    <p class="helper-text" id="helperText">Click the card to reveal your surprise</p>
+          <span class="cover-title">Happy Birthday!</span>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <audio id="birthdayMusic" src="assets/music.mp3" preload="auto" loop></audio>
-  <script src="js/script.js"></script>
+  <audio id="birthdayMusic" src="./assets/music.mp3" preload="auto" loop></audio>
 </body>
 </html>
