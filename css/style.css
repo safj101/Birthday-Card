@@ -292,3 +292,20 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+.card-cover .cover-title {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+
+    text-align: center;
+    writing-mode: horizontal-tb;
+    text-orientation: mixed;
+    transform: none;
+
+    font-size: clamp(2.8rem, 11vw, 3.6rem);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    white-space: normal;
+}
