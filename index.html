@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211638">
+  <title>A Birthday Surprise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <main class="scene">
+    <p class="eyebrow">A little something for you</p>
+
+    <button class="card" id="birthdayCard" type="button"
+            aria-label="Open the birthday card" aria-expanded="false">
+      <span class="card-shadow" aria-hidden="true"></span>
+
+      <span class="card-cover">
+        <span class="cover-sparkle sparkle-one">✦</span>
+        <span class="cover-sparkle sparkle-two">✧</span>
+        <span class="cover-topline">A SPECIAL DAY FOR</span>
+        <span class="cover-title">YOU!</span>
+        <span class="cover-subtitle">tap to open</span>
+        <span class="cover-seal" aria-hidden="true">♡</span>
+      </span>
+
+      <span class="card-inside">
+        <span class="inside-art" aria-hidden="true"></span>
+        <span class="inside-content">
+          <span class="inside-kicker">TODAY IS ALL ABOUT YOU</span>
+          <span class="inside-title">Happy Birthday!</span>
+          <span class="inside-message">
+            Wishing you a day filled with little joys, big smiles,
+            and memories that make you happy. You deserve all the
+            wonderful things life has to offer.
+          </span>
+          <span class="inside-signoff">Have the best day ✨</span>
+          <span class="inside-actions">
+            <span class="firework-button" id="fireworkButton" role="button" tabindex="0">
+              Launch more fireworks <span aria-hidden="true">🎆</span>
+            </span>
+            <span class="close-hint">Tap the card again to close</span>
+          </span>
+        </span>
+      </span>
+    </button>
+
+    <p class="helper-text" id="helperText">Click the card to reveal your surprise</p>
+  </main>
+
+  <audio id="birthdayMusic" src="assets/music.mp3" preload="auto" loop></audio>
+  <script src="js/script.js"></script>
+</body>
+</html>
